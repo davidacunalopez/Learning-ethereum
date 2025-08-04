@@ -1,0 +1,27 @@
+{
+  "name": "learnig-ethereum",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/davidacunalopez/Learning-ethereum#readme",
+  "bugs": {
+    "url": "https://github.com/davidacunalopez/Learning-ethereum/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/davidacunalopez/Learning-ethereum.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "ethers": "^6.15.0"
+  },
+  "devDependencies": {
+    "hardhat": "^2.26.1"
+  }
+}
